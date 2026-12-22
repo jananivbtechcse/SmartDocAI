@@ -1,0 +1,6 @@
+@SmartDocAI_HostAddress = http://localhost:5092
+
+GET {{SmartDocAI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

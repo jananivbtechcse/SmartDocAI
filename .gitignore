@@ -1,0 +1,79 @@
+# ========================================
+# SmartDocAI - Git Ignore
+# ========================================
+
+# .NET build outputs
+bin/
+obj/
+Debug/
+Release/
+artifacts/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+.history/
+
+# Rider
+.idea/
+*.sln.iml
+
+# ========================================
+# API Keys and Secrets
+# ========================================
+
+# Local development configuration containing API keys
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Secret files
+secrets.json
+*.secret
+*.secrets
+
+# ========================================
+# Logs and Temporary Files
+# ========================================
+
+*.log
+logs/
+temp/
+tmp/
+*.tmp
+*.bak
+
+# ========================================
+# Uploaded Documents
+# ========================================
+
+uploads/
+UploadedFiles/
+*.pdf
+
+# ========================================
+# OS Files
+# ========================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================================
+# Test Results
+# ========================================
+
+TestResults/
+coverage/
+coverage.xml
